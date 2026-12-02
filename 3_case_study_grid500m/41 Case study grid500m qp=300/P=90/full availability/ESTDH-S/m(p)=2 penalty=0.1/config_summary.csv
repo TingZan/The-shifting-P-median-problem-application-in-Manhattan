@@ -1,0 +1,2 @@
+timestamp,run_id,P,m_p,penalty,relocation_budget_total,relocations_used,objective,avg_response_time_min,zonal_model_objective,deferred_call_share,max_zonal_mip_gap,zone_mip_gaps,zones_time_limited,zone_time_limit_s,solve_runtime_s,wall_time_s,folder
+2026-11-26T12:51:02,20261126-121219,90,2,0.1,180,29,8838.578,10.9278,8894.448,0.0,0.00996,z1=0.00000;z2=0.00004;z3=0.00037;z4=0.00000;z5=0.00996,0,1800,2273.5,2322.5,m(p)=2 penalty=0.1

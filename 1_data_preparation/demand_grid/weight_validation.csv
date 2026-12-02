@@ -1,0 +1,6 @@
+proxy,R2,coefficients
+land area (even split),0.633,km2=14.69
+total building floor area,0.159,bldg=3.932e-07
+residential units,0.3,units=0.000792
+population,0.368,pop=0.0004608
+population + commercial floor area (USED),0.598,pop=0.0003659; com=2.838e-07

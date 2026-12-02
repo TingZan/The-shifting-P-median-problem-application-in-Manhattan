@@ -1,0 +1,13 @@
+zone,window,W_h,D_h,active_safeguards,reference_objective_B,committed_cost,committed_relocations,remaining_budget_before,remaining_budget_after,status,mip_gap,runtime_s,time_limited
+2,0,0-7,0-3,,706.005454,404.205503,1,amb_4=6;amb_5=6,amb_4=6;amb_5=5,OPTIMAL,0.0,0.359,False
+2,1,4-11,4-7,W0,557.321199,301.799951,2,amb_4=6;amb_5=5,amb_4=5;amb_5=4,OPTIMAL,0.0,0.428,False
+2,2,8-15,8-11,W1,589.293553,255.521248,0,amb_4=5;amb_5=4,amb_4=5;amb_5=4,OPTIMAL,0.0,0.359,False
+2,3,12-19,12-15,W2,897.484813,333.772305,4,amb_4=5;amb_5=4,amb_4=1;amb_5=4,OPTIMAL,0.0,0.339,False
+2,4,16-23,16-19,W3,1240.051338,563.712508,0,amb_4=1;amb_5=4,amb_4=1;amb_5=4,OPTIMAL,0.0,0.335,False
+2,5,20-27,20-23,W4,1367.770762,676.33883,0,amb_4=1;amb_5=4,amb_4=1;amb_5=4,OPTIMAL,0.0,0.352,False
+2,6,24-31,24-27,W5,1353.376055,691.431932,0,amb_4=1;amb_5=4,amb_4=1;amb_5=4,OPTIMAL,0.0,0.46,False
+2,7,28-35,28-31,W6,1320.660519,661.944123,0,amb_4=1;amb_5=4,amb_4=1;amb_5=4,OPTIMAL,0.0,0.395,False
+2,8,32-39,32-35,W7,1267.597717,658.716397,2,amb_4=1;amb_5=4,amb_4=0;amb_5=3,OPTIMAL,0.0,0.407,False
+2,9,36-43,36-39,W8,1179.782441,608.88132,2,amb_4=0;amb_5=3,amb_4=0;amb_5=1,OPTIMAL,0.000291,0.035,False
+2,10,40-47,40-43,W9,1056.493394,570.90112,0,amb_4=0;amb_5=1,amb_4=0;amb_5=1,OPTIMAL,0.005827,0.072,False
+2,11,44-47,44-47,W10,484.001289,484.001289,1,amb_4=0;amb_5=1,amb_4=0;amb_5=0,OPTIMAL,0.008721,0.098,False

@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# solver artifacts and logs
+*.lp
+*.mps
+*.sol
+*.prm
+*.log
+logs/
+worker_logs/
+.claims/
+.heavy/
+# licenses and credentials
+gurobi.lic
+.env
+# large raw downloads
+*.parquet

@@ -1,0 +1,13 @@
+zone,window,W_h,D_h,active_safeguards,reference_objective_B,committed_cost,committed_relocations,remaining_budget_before,remaining_budget_after,status,mip_gap,runtime_s,time_limited
+5,0,0-7,0-3,,221.688883,131.200356,12,amb_2=10;amb_10=10;amb_12=10;amb_23=10;amb_29=10;amb_36=10;amb_38=10;amb_43=10,amb_2=7;amb_10=10;amb_12=9;amb_23=8;amb_29=10;amb_36=7;amb_38=9;amb_43=8,OPTIMAL,0.00615,9.43,False
+5,1,4-11,4-7,W0,156.761021,90.438314,3,amb_2=7;amb_10=10;amb_12=9;amb_23=8;amb_29=10;amb_36=7;amb_38=9;amb_43=8,amb_2=7;amb_10=10;amb_12=9;amb_23=8;amb_29=10;amb_36=6;amb_38=9;amb_43=6,OPTIMAL,0.007703,14.831,False
+5,2,8-15,8-11,W1,148.108653,66.322707,8,amb_2=7;amb_10=10;amb_12=9;amb_23=8;amb_29=10;amb_36=6;amb_38=9;amb_43=6,amb_2=7;amb_10=8;amb_12=7;amb_23=8;amb_29=10;amb_36=4;amb_38=7;amb_43=6,OPTIMAL,0.005411,15.828,False
+5,3,12-19,12-15,W2,252.701891,81.785946,4,amb_2=7;amb_10=8;amb_12=7;amb_23=8;amb_29=10;amb_36=4;amb_38=7;amb_43=6,amb_2=7;amb_10=6;amb_12=6;amb_23=8;amb_29=10;amb_36=4;amb_38=6;amb_43=6,OPTIMAL,0.001968,14.315,False
+5,4,16-23,16-19,W3,370.418723,170.915945,5,amb_2=7;amb_10=6;amb_12=6;amb_23=8;amb_29=10;amb_36=4;amb_38=6;amb_43=6,amb_2=7;amb_10=4;amb_12=6;amb_23=8;amb_29=10;amb_36=3;amb_38=6;amb_43=4,OPTIMAL,0.003623,11.23,False
+5,5,20-27,20-23,W4,422.190248,199.499925,5,amb_2=7;amb_10=4;amb_12=6;amb_23=8;amb_29=10;amb_36=3;amb_38=6;amb_43=4,amb_2=7;amb_10=3;amb_12=6;amb_23=8;amb_29=10;amb_36=1;amb_38=6;amb_43=2,OPTIMAL,0.008303,8.931,False
+5,6,24-31,24-27,W5,429.453331,222.690323,7,amb_2=7;amb_10=3;amb_12=6;amb_23=8;amb_29=10;amb_36=1;amb_38=6;amb_43=2,amb_2=7;amb_10=3;amb_12=5;amb_23=7;amb_29=8;amb_36=0;amb_38=5;amb_43=1,OPTIMAL,0.005199,10.096,False
+5,7,28-35,28-31,W6,431.26035,206.763008,7,amb_2=7;amb_10=3;amb_12=5;amb_23=7;amb_29=8;amb_36=0;amb_38=5;amb_43=1,amb_2=7;amb_10=2;amb_12=4;amb_23=5;amb_29=8;amb_36=0;amb_38=3;amb_43=0,OPTIMAL,0.002628,4.148,False
+5,8,32-39,32-35,W7,421.884777,224.497342,7,amb_2=7;amb_10=2;amb_12=4;amb_23=5;amb_29=8;amb_36=0;amb_38=3;amb_43=0,amb_2=5;amb_10=0;amb_12=4;amb_23=4;amb_29=6;amb_36=0;amb_38=3;amb_43=0,OPTIMAL,0.00123,2.762,False
+5,9,36-43,36-39,W8,373.265181,197.387435,2,amb_2=5;amb_10=0;amb_12=4;amb_23=4;amb_29=6;amb_36=0;amb_38=3;amb_43=0,amb_2=5;amb_10=0;amb_12=4;amb_23=3;amb_29=6;amb_36=0;amb_38=2;amb_43=0,OPTIMAL,5.2e-05,1.276,False
+5,10,40-47,40-43,W9,338.327431,175.877745,2,amb_2=5;amb_10=0;amb_12=4;amb_23=3;amb_29=6;amb_36=0;amb_38=2;amb_43=0,amb_2=5;amb_10=0;amb_12=4;amb_23=3;amb_29=4;amb_36=0;amb_38=2;amb_43=0,OPTIMAL,0.000161,1.623,False
+5,11,44-47,44-47,W10,162.449685,162.449685,6,amb_2=5;amb_10=0;amb_12=4;amb_23=3;amb_29=4;amb_36=0;amb_38=2;amb_43=0,amb_2=2;amb_10=0;amb_12=3;amb_23=3;amb_29=2;amb_36=0;amb_38=2;amb_43=0,OPTIMAL,6.2e-05,0.538,False

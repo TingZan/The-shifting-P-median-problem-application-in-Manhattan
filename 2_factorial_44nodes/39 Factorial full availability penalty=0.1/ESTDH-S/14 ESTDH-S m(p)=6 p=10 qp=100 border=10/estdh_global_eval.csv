@@ -1,0 +1,2 @@
+run_id,zonal_model_objective,global_objective,global_avg_response_min,expected_total_calls,deferred_expected_calls,deferred_call_share,global_runtime_s
+20261016-220217,26153.606,21604.013,26.711,808.82,0.0,0.0,0.0043

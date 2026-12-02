@@ -1,0 +1,13 @@
+zone,window,W_h,D_h,active_safeguards,reference_objective_B,committed_cost,committed_relocations,remaining_budget_before,remaining_budget_after,status,mip_gap,runtime_s,time_limited
+3,0,0-7,0-3,,292.166937,167.655082,9,amb_3=10;amb_8=10;amb_17=10;amb_19=10;amb_21=10,amb_3=9;amb_8=8;amb_17=9;amb_19=8;amb_21=7,OPTIMAL,0.008091,4.511,False
+3,1,4-11,4-7,W0,215.058969,124.511856,16,amb_3=9;amb_8=8;amb_17=9;amb_19=8;amb_21=7,amb_3=6;amb_8=4;amb_17=7;amb_19=4;amb_21=4,OPTIMAL,0.000198,5.83,False
+3,2,8-15,8-11,W1,235.061196,90.547114,13,amb_3=6;amb_8=4;amb_17=7;amb_19=4;amb_21=4,amb_3=3;amb_8=1;amb_17=4;amb_19=2;amb_21=2,OPTIMAL,0.002008,5.192,False
+3,3,12-19,12-15,W2,368.142199,144.514082,9,amb_3=3;amb_8=1;amb_17=4;amb_19=2;amb_21=2,amb_3=1;amb_8=0;amb_17=2;amb_19=0;amb_21=0,OPTIMAL,0.005891,5.321,False
+3,4,16-23,16-19,W3,490.845576,223.628117,3,amb_3=1;amb_8=0;amb_17=2;amb_19=0;amb_21=0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,1.095,False
+3,5,20-27,20-23,W4,603.748988,267.217459,0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.109,False
+3,6,24-31,24-27,W5,727.680843,336.531529,0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.08,False
+3,7,28-35,28-31,W6,716.154376,391.149314,0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.079,False
+3,8,32-39,32-35,W7,621.383623,325.005062,0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.071,False
+3,9,36-43,36-39,W8,556.912028,296.378561,0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.084,False
+3,10,40-47,40-43,W9,467.040403,260.533468,0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.082,False
+3,11,44-47,44-47,W10,206.506935,206.506935,0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.04,False

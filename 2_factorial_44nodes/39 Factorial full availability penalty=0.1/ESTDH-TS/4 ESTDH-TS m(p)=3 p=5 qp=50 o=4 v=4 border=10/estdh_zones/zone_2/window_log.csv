@@ -1,0 +1,13 @@
+zone,window,W_h,D_h,active_safeguards,reference_objective_B,committed_cost,committed_relocations,remaining_budget_before,remaining_budget_after,status,mip_gap,runtime_s,time_limited
+2,0,0-7,0-3,,981.064395,562.852219,3,amb_4=3,amb_4=0,OPTIMAL,0.009435,0.011,False
+2,1,4-11,4-7,W0,771.905412,418.212176,0,amb_4=0,amb_4=0,OPTIMAL,0.0,0.004,False
+2,2,8-15,8-11,W1,807.319936,353.693236,0,amb_4=0,amb_4=0,OPTIMAL,0.0,0.005,False
+2,3,12-19,12-15,W2,1216.153071,453.6267,0,amb_4=0,amb_4=0,OPTIMAL,0.0,0.006,False
+2,4,16-23,16-19,W3,1684.109323,762.526371,0,amb_4=0,amb_4=0,OPTIMAL,0.0,0.005,False
+2,5,20-27,20-23,W4,1855.074759,921.582952,0,amb_4=0,amb_4=0,OPTIMAL,0.0,0.006,False
+2,6,24-31,24-27,W5,1833.245616,933.491806,0,amb_4=0,amb_4=0,OPTIMAL,0.0,0.005,False
+2,7,28-35,28-31,W6,1792.019839,899.753809,0,amb_4=0,amb_4=0,OPTIMAL,0.0,0.004,False
+2,8,32-39,32-35,W7,1713.329603,892.26603,0,amb_4=0,amb_4=0,OPTIMAL,0.0,0.003,False
+2,9,36-43,36-39,W8,1616.76899,821.063573,0,amb_4=0,amb_4=0,OPTIMAL,0.0,0.004,False
+2,10,40-47,40-43,W9,1466.602948,795.705417,0,amb_4=0,amb_4=0,OPTIMAL,0.0,0.005,False
+2,11,44-47,44-47,W10,670.897531,670.897531,0,amb_4=0,amb_4=0,OPTIMAL,0.0,0.004,False

@@ -1,0 +1,2 @@
+timestamp,run_id,P,L,relocation_budget_total,commit_intervals_o,lookahead_intervals_v,safeguard_eps,windows,objective,avg_response_time_min,best_bound,mip_gap,max_window_mip_gap,solve_runtime_s,primary_runtime_s,relocation_runtime_s,cleanup_runtime_s,global_eval_runtime_s,total_relocations_used,relocation_optimal,relocation_time_limit_s,relocation_windows_proven,expected_total_calls
+2026-11-29T22:07:10,20261129-201849,30,48,30,4,4,0.01,12,14962.585,18.499,,,0.00975,6132.83,3875.8,0.0,112.19,0.0312,30,False,skipped; penalty=0.01,0,808.82

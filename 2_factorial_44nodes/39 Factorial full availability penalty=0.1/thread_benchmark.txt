@@ -1,0 +1,8 @@
+Gurobi thread benchmark on this PC (Intel i9-12900K: 8 performance + 8 efficiency cores, 24 logical; Gurobi 12.0.1)
+ESTDH-T Run 13 (P=10, q_p=10, m_p=3), full availability, penalty 0.1, solved alone:
+  threads=2: relocations 21/30, solve 48.3s, wall 64.6s, max gap 0.996%
+  threads=4: relocations 23/30, solve 26.1s, wall 42.5s, max gap 0.857%
+  threads=8: relocations 30/30, solve 20.6s, wall 36.9s, max gap 0.976%
+  threads=16: relocations 28/30, solve 58.4s, wall 74.6s, max gap 0.772%
+Chosen: 4 worker processes x 4 threads each (16 threads = 16 physical cores).
+Threads=16 for a single solve was slower than 4 or 8; 4 parallel 4-thread jobs give the highest throughput.

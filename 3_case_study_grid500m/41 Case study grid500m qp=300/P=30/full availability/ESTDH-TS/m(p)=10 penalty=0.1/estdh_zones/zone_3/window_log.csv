@@ -1,0 +1,13 @@
+zone,window,W_h,D_h,active_safeguards,reference_objective_B,committed_cost,committed_relocations,remaining_budget_before,remaining_budget_after,status,mip_gap,runtime_s,time_limited
+3,0,0-7,0-3,,261.554453,150.016907,0,amb_3=10;amb_8=10;amb_17=10;amb_19=10;amb_21=10,amb_3=10;amb_8=10;amb_17=10;amb_19=10;amb_21=10,OPTIMAL,0.001027,8.701,False
+3,1,4-11,4-7,W0,199.953693,111.537546,2,amb_3=10;amb_8=10;amb_17=10;amb_19=10;amb_21=10,amb_3=10;amb_8=9;amb_17=9;amb_19=10;amb_21=10,OPTIMAL,0.003832,6.325,False
+3,2,8-15,8-11,W1,201.842836,88.416147,0,amb_3=10;amb_8=9;amb_17=9;amb_19=10;amb_21=10,amb_3=10;amb_8=9;amb_17=9;amb_19=10;amb_21=10,OPTIMAL,0.004132,6.596,False
+3,3,12-19,12-15,W2,325.998689,113.426689,2,amb_3=10;amb_8=9;amb_17=9;amb_19=10;amb_21=10,amb_3=10;amb_8=9;amb_17=7;amb_19=10;amb_21=10,OPTIMAL,0.00249,9.399,False
+3,4,16-23,16-19,W3,475.240168,212.572,2,amb_3=10;amb_8=9;amb_17=7;amb_19=10;amb_21=10,amb_3=10;amb_8=9;amb_17=5;amb_19=10;amb_21=10,OPTIMAL,0.000793,8.288,False
+3,5,20-27,20-23,W4,556.524134,262.668169,2,amb_3=10;amb_8=9;amb_17=5;amb_19=10;amb_21=10,amb_3=10;amb_8=9;amb_17=4;amb_19=10;amb_21=9,OPTIMAL,0.0,10.954,False
+3,6,24-31,24-27,W5,592.781537,293.855966,0,amb_3=10;amb_8=9;amb_17=4;amb_19=10;amb_21=9,amb_3=10;amb_8=9;amb_17=4;amb_19=10;amb_21=9,OPTIMAL,0.000578,7.037,False
+3,7,28-35,28-31,W6,580.274267,298.925571,0,amb_3=10;amb_8=9;amb_17=4;amb_19=10;amb_21=9,amb_3=10;amb_8=9;amb_17=4;amb_19=10;amb_21=9,OPTIMAL,0.000112,8.393,False
+3,8,32-39,32-35,W7,539.698866,281.348696,1,amb_3=10;amb_8=9;amb_17=4;amb_19=10;amb_21=9,amb_3=10;amb_8=9;amb_17=4;amb_19=10;amb_21=8,OPTIMAL,0.002989,11.598,False
+3,9,36-43,36-39,W8,494.005784,258.35017,3,amb_3=10;amb_8=9;amb_17=4;amb_19=10;amb_21=8,amb_3=10;amb_8=9;amb_17=2;amb_19=10;amb_21=7,OPTIMAL,0.000313,11.125,False
+3,10,40-47,40-43,W9,429.349184,235.655614,1,amb_3=10;amb_8=9;amb_17=2;amb_19=10;amb_21=7,amb_3=10;amb_8=9;amb_17=2;amb_19=10;amb_21=6,OPTIMAL,0.006141,6.885,False
+3,11,44-47,44-47,W10,193.69357,193.69357,0,amb_3=10;amb_8=9;amb_17=2;amb_19=10;amb_21=6,amb_3=10;amb_8=9;amb_17=2;amb_19=10;amb_21=6,OPTIMAL,0.001008,2.745,False

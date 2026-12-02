@@ -1,0 +1,13 @@
+window,W_h,D_h,active_safeguards,reference_objective_B,committed_cost,committed_relocations,relocation_proven,remaining_budget_before,remaining_budget_after,status,mip_gap,runtime_s
+0,0-7,0-3,,3315.657364,1875.498663,2,False,amb_0=12;amb_1=12;amb_2=12;amb_3=12;amb_4=12,amb_0=12;amb_1=12;amb_2=12;amb_3=10;amb_4=12,OPTIMAL,0.0,1.066
+1,4-11,4-7,W0,2601.465834,1440.158701,0,False,amb_0=12;amb_1=12;amb_2=12;amb_3=10;amb_4=12,amb_0=12;amb_1=12;amb_2=12;amb_3=10;amb_4=12,OPTIMAL,0.0,0.914
+2,8-15,8-11,W1,2620.21258,1161.307132,0,False,amb_0=12;amb_1=12;amb_2=12;amb_3=10;amb_4=12,amb_0=12;amb_1=12;amb_2=12;amb_3=10;amb_4=12,OPTIMAL,0.0,0.87
+3,12-19,12-15,W2,4001.471056,1458.905448,0,False,amb_0=12;amb_1=12;amb_2=12;amb_3=10;amb_4=12,amb_0=12;amb_1=12;amb_2=12;amb_3=10;amb_4=12,OPTIMAL,0.0,1.064
+4,16-23,16-19,W3,5776.215944,2542.565608,0,False,amb_0=12;amb_1=12;amb_2=12;amb_3=10;amb_4=12,amb_0=12;amb_1=12;amb_2=12;amb_3=10;amb_4=12,OPTIMAL,0.0,0.911
+5,20-27,20-23,W4,6717.956519,3233.650336,0,False,amb_0=12;amb_1=12;amb_2=12;amb_3=10;amb_4=12,amb_0=12;amb_1=12;amb_2=12;amb_3=10;amb_4=12,OPTIMAL,0.0,0.869
+6,24-31,24-27,W5,6904.295816,3484.306183,0,False,amb_0=12;amb_1=12;amb_2=12;amb_3=10;amb_4=12,amb_0=12;amb_1=12;amb_2=12;amb_3=10;amb_4=12,OPTIMAL,0.0,0.971
+7,28-35,28-31,W6,6662.950288,3419.989632,4,False,amb_0=12;amb_1=12;amb_2=12;amb_3=10;amb_4=12,amb_0=12;amb_1=12;amb_2=12;amb_3=8;amb_4=10,OPTIMAL,0.0,0.92
+8,32-39,32-35,W7,6233.282032,3242.960656,2,False,amb_0=12;amb_1=12;amb_2=12;amb_3=8;amb_4=10,amb_0=12;amb_1=12;amb_2=12;amb_3=6;amb_4=10,OPTIMAL,0.0,1.06
+9,36-43,36-39,W8,5783.634864,2990.321375,0,False,amb_0=12;amb_1=12;amb_2=12;amb_3=6;amb_4=10,amb_0=12;amb_1=12;amb_2=12;amb_3=6;amb_4=10,OPTIMAL,0.0,1.15
+10,40-47,40-43,W9,5095.106426,2793.313489,1,False,amb_0=12;amb_1=12;amb_2=12;amb_3=6;amb_4=10,amb_0=12;amb_1=12;amb_2=12;amb_3=5;amb_4=10,OPTIMAL,0.0,0.98
+11,44-47,44-47,W10,2301.792938,2301.792938,2,False,amb_0=12;amb_1=12;amb_2=12;amb_3=5;amb_4=10,amb_0=12;amb_1=12;amb_2=12;amb_3=3;amb_4=10,OPTIMAL,0.0,0.45

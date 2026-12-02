@@ -1,0 +1,91 @@
+nodes = 246
+calls_per_day = 808.82
+distinct_nearest_sites = 177
+ideal_bound_rt (every call from nearest site) = 9.467
+avail_P30 = {'P': 30.0, 'unavail_pct': 16.18, 'avail_min': 25.0, 'avail_max': 27.0, 'amb_avail_min_pct': 41.67, 'amb_avail_max_pct': 95.83, 'spell_min': 2.0, 'spell_max': 6.0, 'spell_mean': 2.4, 'unavail_low_demand_pct': 15.97, 'unavail_high_demand_pct': 16.39}
+avail_P60 = {'P': 60.0, 'unavail_pct': 15.45, 'avail_min': 47.0, 'avail_max': 55.0, 'amb_avail_min_pct': 41.67, 'amb_avail_max_pct': 95.83, 'spell_min': 2.0, 'spell_max': 6.0, 'spell_mean': 2.43, 'unavail_low_demand_pct': 15.83, 'unavail_high_demand_pct': 15.07}
+avail_P90 = {'P': 90.0, 'unavail_pct': 16.18, 'avail_min': 73.0, 'avail_max': 81.0, 'amb_avail_min_pct': 41.67, 'amb_avail_max_pct': 95.83, 'spell_min': 2.0, 'spell_max': 6.0, 'spell_mean': 2.38, 'unavail_low_demand_pct': 15.93, 'unavail_high_demand_pct': 16.44}
+exogenous_P30_T = m0 18.47, best 17.46 at m_p=10 (-5.4%), moves 130
+exogenous_P30_S = m0 18.65, best 18.23 at m_p=25 (-2.2%), moves 221
+exogenous_P30_TS = m0 19.24, best 18.24 at m_p=25 (-5.2%), moves 192
+exogenous_P60_T = m0 13.88, best 13.14 at m_p=5 (-5.3%), moves 182
+exogenous_P60_S = m0 14.01, best 13.68 at m_p=25 (-2.4%), moves 477
+exogenous_P60_TS = m0 14.37, best 13.69 at m_p=10 (-4.7%), moves 279
+exogenous_P90_T = m0 12.12, best 11.22 at m_p=5 (-7.4%), moves 236
+exogenous_P90_S = m0 11.95, best 11.63 at m_p=5 (-2.6%), moves 308
+exogenous_P90_TS = m0 12.31, best 11.64 at m_p=10 (-5.5%), moves 389
+full_P30_T = m0 16.34, best 16.28 at m_p=5 (-0.3%), moves 21
+full_P30_S = m0 16.75, best 16.75 at m_p=0 (+0.0%), moves 0
+full_P30_TS = m0 17.06, best 16.74 at m_p=10 (-1.9%), moves 63
+full_P60_T = m0 12.29, best 12.25 at m_p=3 (-0.3%), moves 17
+full_P60_S = m0 12.70, best 12.69 at m_p=5 (-0.1%), moves 129
+full_P60_TS = m0 12.74, best 12.69 at m_p=2 (-0.4%), moves 47
+full_P90_T = m0 10.61, best 10.59 at m_p=2 (-0.2%), moves 9
+full_P90_S = m0 10.88, best 10.88 at m_p=0 (+0.0%), moves 0
+full_P90_TS = m0 10.89, best 10.89 at m_p=0 (+0.0%), moves 0
+P30_T_unavail_loss_m0 = 2.13 min
+P30_static_unavail_loss = 1.72 min (10.5%)
+P30_relocation_recovers_of_static_loss = 32%
+P30_dyn_vs_static = -3.03% vs best static, -0.26% vs bound
+P60_T_unavail_loss_m0 = 1.59 min
+P60_static_unavail_loss = 1.24 min (10.1%)
+P60_relocation_recovers_of_static_loss = 28%
+P60_dyn_vs_static = -2.60% vs best static, -0.36% vs bound
+P90_T_unavail_loss_m0 = 1.51 min
+P90_static_unavail_loss = 1.04 min (9.8%)
+P90_relocation_recovers_of_static_loss = 40%
+P90_dyn_vs_static = -3.55% vs best static, -0.29% vs bound
+P30_T_best_m = 10
+P30_S_best_m = 25
+P30_TS_best_m = 25
+P30_corr(gain_l, unavailable_l) = 0.282
+P30_corr(gain_l, static_loss_l) = 0.796
+P30_corr(gain_l, calls_l) = 0.381
+P30_gain_share_in_high_unavail_intervals = 92% (42 intervals)
+P30_intervals_dynamic_better = 47
+P30_static_full_call_p50_p90 = 16.14 / 25.39
+P30_static_exog_call_p50_p90 = 17.50 / 28.34
+P30_T_best_call_p50_p90 = 17.41 / 27.01
+P30_T_m0_call_p50_p90 = 17.81 / 29.43
+P30_nodes_better/worse_dyn_vs_static = 201/45
+P30_unavailable_range = 3-5
+P30_static_loss_share_of_static_exog = 9.5%
+P60_T_best_m = 5
+P60_S_best_m = 25
+P60_TS_best_m = 10
+P60_corr(gain_l, unavailable_l) = 0.292
+P60_corr(gain_l, static_loss_l) = 0.832
+P60_corr(gain_l, calls_l) = 0.547
+P60_gain_share_in_high_unavail_intervals = 51% (22 intervals)
+P60_intervals_dynamic_better = 48
+P60_static_full_call_p50_p90 = 12.04 / 19.23
+P60_static_exog_call_p50_p90 = 13.16 / 21.45
+P60_T_best_call_p50_p90 = 13.20 / 20.32
+P60_T_m0_call_p50_p90 = 13.33 / 22.26
+P60_nodes_better/worse_dyn_vs_static = 194/52
+P60_unavailable_range = 5-13
+P60_static_loss_share_of_static_exog = 9.2%
+P90_T_best_m = 5
+P90_S_best_m = 5
+P90_TS_best_m = 10
+P90_corr(gain_l, unavailable_l) = 0.392
+P90_corr(gain_l, static_loss_l) = 0.868
+P90_corr(gain_l, calls_l) = 0.551
+P90_gain_share_in_high_unavail_intervals = 43% (18 intervals)
+P90_intervals_dynamic_better = 48
+P90_static_full_call_p50_p90 = 10.55 / 16.43
+P90_static_exog_call_p50_p90 = 11.42 / 18.41
+P90_T_best_call_p50_p90 = 11.10 / 17.98
+P90_T_m0_call_p50_p90 = 11.59 / 19.32
+P90_nodes_better/worse_dyn_vs_static = 207/35
+P90_unavailable_range = 9-17
+P90_static_loss_share_of_static_exog = 8.9%
+P30_T_marginal_callmin_per_move m0->3 = 5.98
+P30_T_marginal_callmin_per_move m3->5 = 6.57
+P30_T_marginal_callmin_per_move m5->10 = 7.31
+P60_T_marginal_callmin_per_move m0->3 = 3.23
+P60_T_marginal_callmin_per_move m3->5 = 5.93
+P60_T_marginal_callmin_per_move m5->10 = -0.31
+P90_T_marginal_callmin_per_move m0->3 = 2.84
+P90_T_marginal_callmin_per_move m3->5 = -1.24
+P90_T_marginal_callmin_per_move m5->10 = -0.14

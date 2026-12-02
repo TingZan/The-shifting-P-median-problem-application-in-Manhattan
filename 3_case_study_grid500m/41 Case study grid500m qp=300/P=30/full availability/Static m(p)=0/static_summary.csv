@@ -1,0 +1,2 @@
+timestamp,P,m_p,sites,objective,avg_response_time_min,best_bound,bound_avg_response_min,mip_gap,status,runtime_s,wall_time_s,occupied_sites,ESTDH-S_m0_avg_response_min,ESTDH-S_m0_excess_over_bound_pct,ESTDH-T_m0_avg_response_min,ESTDH-T_m0_excess_over_bound_pct,ESTDH-TS_m0_avg_response_min,ESTDH-TS_m0_excess_over_bound_pct
+2026-12-01T05:31:48,30,0,300,13174.686,16.2888,13174.686,16.2888,0.0,OPTIMAL,384.4,385.0,30,16.7519,2.84,16.3373,0.3,17.0615,4.74

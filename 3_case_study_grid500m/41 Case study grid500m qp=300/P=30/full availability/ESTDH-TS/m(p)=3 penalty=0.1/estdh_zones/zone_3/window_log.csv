@@ -1,0 +1,13 @@
+zone,window,W_h,D_h,active_safeguards,reference_objective_B,committed_cost,committed_relocations,remaining_budget_before,remaining_budget_after,status,mip_gap,runtime_s,time_limited
+3,0,0-7,0-3,,261.643192,150.060241,1,amb_3=3;amb_8=3;amb_17=3;amb_19=3;amb_21=3,amb_3=3;amb_8=2;amb_17=3;amb_19=3;amb_21=3,OPTIMAL,0.006954,13.05,False
+3,1,4-11,4-7,W0,199.660676,111.582951,2,amb_3=3;amb_8=2;amb_17=3;amb_19=3;amb_21=3,amb_3=3;amb_8=1;amb_17=3;amb_19=2;amb_21=3,OPTIMAL,0.004877,12.493,False
+3,2,8-15,8-11,W1,201.795801,88.077724,2,amb_3=3;amb_8=1;amb_17=3;amb_19=2;amb_21=3,amb_3=3;amb_8=0;amb_17=3;amb_19=2;amb_21=2,OPTIMAL,0.00357,12.598,False
+3,3,12-19,12-15,W2,326.883867,113.718076,2,amb_3=3;amb_8=0;amb_17=3;amb_19=2;amb_21=2,amb_3=3;amb_8=0;amb_17=3;amb_19=2;amb_21=0,OPTIMAL,0.001964,5.455,False
+3,4,16-23,16-19,W3,478.741902,213.16579,0,amb_3=3;amb_8=0;amb_17=3;amb_19=2;amb_21=0,amb_3=3;amb_8=0;amb_17=3;amb_19=2;amb_21=0,OPTIMAL,0.0,1.802,False
+3,5,20-27,20-23,W4,563.39123,265.576112,0,amb_3=3;amb_8=0;amb_17=3;amb_19=2;amb_21=0,amb_3=3;amb_8=0;amb_17=3;amb_19=2;amb_21=0,OPTIMAL,0.001883,1.636,False
+3,6,24-31,24-27,W5,599.727286,297.815118,0,amb_3=3;amb_8=0;amb_17=3;amb_19=2;amb_21=0,amb_3=3;amb_8=0;amb_17=3;amb_19=2;amb_21=0,OPTIMAL,0.002216,1.575,False
+3,7,28-35,28-31,W6,586.125868,301.912168,0,amb_3=3;amb_8=0;amb_17=3;amb_19=2;amb_21=0,amb_3=3;amb_8=0;amb_17=3;amb_19=2;amb_21=0,OPTIMAL,0.004914,1.536,False
+3,8,32-39,32-35,W7,543.693556,284.2137,0,amb_3=3;amb_8=0;amb_17=3;amb_19=2;amb_21=0,amb_3=3;amb_8=0;amb_17=3;amb_19=2;amb_21=0,OPTIMAL,0.002914,1.772,False
+3,9,36-43,36-39,W8,495.399514,259.479856,0,amb_3=3;amb_8=0;amb_17=3;amb_19=2;amb_21=0,amb_3=3;amb_8=0;amb_17=3;amb_19=2;amb_21=0,OPTIMAL,0.0,2.072,False
+3,10,40-47,40-43,W9,430.275019,235.919658,0,amb_3=3;amb_8=0;amb_17=3;amb_19=2;amb_21=0,amb_3=3;amb_8=0;amb_17=3;amb_19=2;amb_21=0,OPTIMAL,0.0,1.686,False
+3,11,44-47,44-47,W10,194.355361,194.355361,0,amb_3=3;amb_8=0;amb_17=3;amb_19=2;amb_21=0,amb_3=3;amb_8=0;amb_17=3;amb_19=2;amb_21=0,OPTIMAL,0.000592,0.524,False

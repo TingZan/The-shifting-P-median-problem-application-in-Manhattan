@@ -1,0 +1,2 @@
+window,W_h,D_h,active_safeguards,reference_objective_B,committed_cost,committed_relocations,relocation_proven,remaining_budget_before,remaining_budget_after,status,mip_gap,runtime_s
+0,0-47,0-47,,28774.409387,28774.409387,58,False,amb_0=12;amb_1=12;amb_2=12;amb_3=12;amb_4=12,amb_0=0;amb_1=0;amb_2=2;amb_3=0;amb_4=0,OPTIMAL,0.008783,146.469

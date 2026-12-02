@@ -1,0 +1,13 @@
+zone,window,W_h,D_h,active_safeguards,reference_objective_B,committed_cost,committed_relocations,remaining_budget_before,remaining_budget_after,status,mip_gap,runtime_s,time_limited
+3,0,0-7,0-3,,292.456356,167.721146,1,amb_3=1;amb_8=1;amb_17=1;amb_19=1;amb_21=1,amb_3=1;amb_8=1;amb_17=1;amb_19=1;amb_21=0,OPTIMAL,0.000484,9.203,False
+3,1,4-11,4-7,W0,216.519398,124.73521,1,amb_3=1;amb_8=1;amb_17=1;amb_19=1;amb_21=0,amb_3=0;amb_8=1;amb_17=1;amb_19=1;amb_21=0,OPTIMAL,0.004161,3.948,False
+3,2,8-15,8-11,W1,245.19917,91.784188,0,amb_3=0;amb_8=1;amb_17=1;amb_19=1;amb_21=0,amb_3=0;amb_8=1;amb_17=1;amb_19=1;amb_21=0,OPTIMAL,0.009562,1.63,False
+3,3,12-19,12-15,W2,377.898416,153.631734,1,amb_3=0;amb_8=1;amb_17=1;amb_19=1;amb_21=0,amb_3=0;amb_8=1;amb_17=1;amb_19=0;amb_21=0,OPTIMAL,0.003281,3.115,False
+3,4,16-23,16-19,W3,487.585769,224.266682,1,amb_3=0;amb_8=1;amb_17=1;amb_19=0;amb_21=0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.52,False
+3,5,20-27,20-23,W4,585.222145,263.319087,0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.551,False
+3,6,24-31,24-27,W5,679.774665,321.903058,0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.421,False
+3,7,28-35,28-31,W6,674.995273,360.6093,0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.004198,0.39,False
+3,8,32-39,32-35,W7,609.911997,318.086148,0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.394,False
+3,9,36-43,36-39,W8,554.903212,291.825848,0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.225,False
+3,10,40-47,40-43,W9,472.770977,263.077364,0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.241,False
+3,11,44-47,44-47,W10,209.693614,209.693614,0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.117,False

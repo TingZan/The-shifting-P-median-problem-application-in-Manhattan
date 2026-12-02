@@ -1,0 +1,2 @@
+timestamp,run_id,P,m_p,penalty,relocation_budget_total,relocations_used,objective,avg_response_time_min,max_window_mip_gap,windows_time_limited,solve_runtime_s,wall_time_s,folder
+2026-11-27T15:48:59,20261127-135504,90,1,0.1,90,89,9795.558,12.1109,0.00979,0,5871.9,6835.9,m(p)=1 penalty=0.1

@@ -1,0 +1,13 @@
+zone,window,W_h,D_h,active_safeguards,reference_objective_B,committed_cost,committed_relocations,remaining_budget_before,remaining_budget_after,status,mip_gap,runtime_s,time_limited
+3,0,0-7,0-3,,294.997746,170.262537,2,amb_3=1;amb_8=1;amb_17=1;amb_19=1;amb_21=1,amb_3=1;amb_8=1;amb_17=0;amb_19=1;amb_21=0,OPTIMAL,0.009925,10.312,False
+3,1,4-11,4-7,W0,226.000298,124.73521,2,amb_3=1;amb_8=1;amb_17=0;amb_19=1;amb_21=0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,15.017,False
+3,2,8-15,8-11,W1,308.96857,101.265088,0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.446,False
+3,3,12-19,12-15,W2,456.331378,207.703482,0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.394,False
+3,4,16-23,16-19,W3,542.990731,248.627895,0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.944,False
+3,5,20-27,20-23,W4,641.598242,294.362836,0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.008164,0.817,False
+3,6,24-31,24-27,W5,690.955596,347.235406,0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.81,False
+3,7,28-35,28-31,W6,658.774068,343.72019,0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.724,False
+3,8,32-39,32-35,W7,619.55051,315.053878,0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.003193,0.665,False
+3,9,36-43,36-39,W8,613.686248,304.496632,0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.88,False
+3,10,40-47,40-43,W9,526.022031,309.189616,0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.002898,0.413,False
+3,11,44-47,44-47,W10,216.832415,216.832415,0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=1;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.336,False

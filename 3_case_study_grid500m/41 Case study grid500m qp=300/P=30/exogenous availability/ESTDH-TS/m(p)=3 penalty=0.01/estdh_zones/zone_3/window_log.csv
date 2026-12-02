@@ -1,0 +1,13 @@
+zone,window,W_h,D_h,active_safeguards,reference_objective_B,committed_cost,committed_relocations,remaining_budget_before,remaining_budget_after,status,mip_gap,runtime_s,time_limited
+3,0,0-7,0-3,,292.091175,167.509611,7,amb_3=3;amb_8=3;amb_17=3;amb_19=3;amb_21=3,amb_3=3;amb_8=1;amb_17=2;amb_19=1;amb_21=1,OPTIMAL,0.005853,5.16,False
+3,1,4-11,4-7,W0,215.217858,124.581564,5,amb_3=3;amb_8=1;amb_17=2;amb_19=1;amb_21=1,amb_3=0;amb_8=0;amb_17=2;amb_19=0;amb_21=1,OPTIMAL,0.009732,5.279,False
+3,2,8-15,8-11,W1,244.842307,90.636294,2,amb_3=0;amb_8=0;amb_17=2;amb_19=0;amb_21=1,amb_3=0;amb_8=0;amb_17=1;amb_19=0;amb_21=0,OPTIMAL,0.008662,1.306,False
+3,3,12-19,12-15,W2,389.539148,154.374152,1,amb_3=0;amb_8=0;amb_17=1;amb_19=0;amb_21=0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.007484,0.299,False
+3,4,16-23,16-19,W3,513.077402,235.164996,0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.09,False
+3,5,20-27,20-23,W4,610.517786,277.912406,0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.077,False
+3,6,24-31,24-27,W5,700.89146,332.60538,0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.077,False
+3,7,28-35,28-31,W6,696.666631,368.28608,0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.073,False
+3,8,32-39,32-35,W7,637.441889,328.380551,0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.081,False
+3,9,36-43,36-39,W8,584.839999,309.061338,0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.08,False
+3,10,40-47,40-43,W9,493.427733,275.778662,0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.086,False
+3,11,44-47,44-47,W10,217.649071,217.649071,0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,amb_3=0;amb_8=0;amb_17=0;amb_19=0;amb_21=0,OPTIMAL,0.0,0.056,False

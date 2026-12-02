@@ -1,0 +1,2 @@
+timestamp,run_id,P,L,relocation_budget_total,commit_intervals_o,lookahead_intervals_v,safeguard_eps,windows,objective,avg_response_time_min,best_bound,mip_gap,max_window_mip_gap,solve_runtime_s,primary_runtime_s,relocation_runtime_s,cleanup_runtime_s,global_eval_runtime_s,total_relocations_used,relocation_optimal,relocation_time_limit_s,relocation_windows_proven,expected_total_calls
+2026-12-01T03:37:26,20261130-235328,90,48,2250,4,4,0.01,12,9072.853,11.217,,,0.00999,12539.47,11080.41,0.0,416.66,0.0832,2201,False,skipped,0,808.82

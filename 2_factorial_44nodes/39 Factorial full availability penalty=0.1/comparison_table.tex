@@ -1,0 +1,64 @@
+\begin{table}[htbp]
+\centering
+\caption{Comparison of the monolithic MILP with \textsc{ESTDH-T}, \textsc{ESTDH-S}, and \textsc{ESTDH-TS} on the selected benchmark runs (full availability, relocation penalty $\epsilon=0.1$).}
+\label{tab:method_scale_comparison}
+\renewcommand{\arraystretch}{1.1}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lccclrrrrrr@{}}
+\toprule
+\multirow{2}{*}{Run} & \multicolumn{3}{c}{Factor Levels} & \multirow{2}{*}{Method} & \multirow{2}{*}{$Z$} & \multirow{2}{*}{$\bar{T}$ (min)} & \multirow{2}{*}{CPU (s)/speedup$^{\mathrm{a}}$} & \multirow{2}{*}{Deviation (\%)$^{\mathrm{b}}$} & \multirow{2}{*}{Gap (\%)$^{\mathrm{c}}$} & \multirow{2}{*}{Relocations allowed/used} \\
+\cmidrule(lr){2-4}
+ & $P$ & $q_p$ & $m_p$ & & & & & & & \\
+\midrule
+\multirow{4}{*}{1} & \multirow{4}{*}{Low} & \multirow{4}{*}{Low} & \multirow{4}{*}{Low} & Monolithic MILP & 30176.94 & 37.310 & 35.19/-- & -- & 0.77 & 15/13 \\
+ & & & & \textsc{ESTDH-T} & 29983.39 & 37.071 & 11.34/3.10 & -0.64 & 0.91 & 15/12 \\
+ & & & & \textsc{ESTDH-S} & 34496.74 & 42.651 & 0.23/154.33 & 14.31 & 0.96 & 15/14 \\
+ & & & & \textsc{ESTDH-TS} & 34378.30 & 42.504 & 0.74/47.55 & 13.92 & 0.80 & 15/6 \\
+\cmidrule(lr){1-11}
+\multirow{4}{*}{5} & \multirow{4}{*}{Low} & \multirow{4}{*}{Medium} & \multirow{4}{*}{Medium} & Monolithic MILP & 30772.52 & 38.046 & 69.99/-- & -- & 0.90 & 30/29 \\
+ & & & & \textsc{ESTDH-T} & 30585.70 & 37.815 & 36.56/1.91 & -0.61 & 0.78 & 30/16 \\
+ & & & & \textsc{ESTDH-S} & 33564.07 & 41.498 & 0.33/212.74 & 9.07 & 0.76 & 30/28 \\
+ & & & & \textsc{ESTDH-TS} & 33286.50 & 41.154 & 0.74/94.33 & 8.17 & 0.90 & 30/18 \\
+\cmidrule(lr){1-11}
+\multirow{4}{*}{9} & \multirow{4}{*}{Low} & \multirow{4}{*}{High} & \multirow{4}{*}{High} & Monolithic MILP & 28774.41 & 35.576 & 146.47/-- & -- & 0.88 & 60/58 \\
+ & & & & \textsc{ESTDH-T} & 28552.66 & 35.302 & 99.19/1.48 & -0.77 & 0.81 & 60/23 \\
+ & & & & \textsc{ESTDH-S} & 32182.55 & 39.790 & 0.51/289.46 & 11.84 & 0.77 & 60/48 \\
+ & & & & \textsc{ESTDH-TS} & 32072.39 & 39.653 & 1.53/95.79 & 11.46 & 1.00 & 60/29 \\
+\midrule
+\multirow{4}{*}{11} & \multirow{4}{*}{Medium} & \multirow{4}{*}{Low} & \multirow{4}{*}{Medium} & Monolithic MILP & 22006.79 & 27.209 & 156.23/-- & -- & 0.95 & 60/53 \\
+ & & & & \textsc{ESTDH-T} & 21933.44 & 27.118 & 32.88/4.75 & -0.33 & 0.96 & 60/32 \\
+ & & & & \textsc{ESTDH-S} & 23513.21 & 29.071 & 8.38/18.64 & 6.85 & 0.86 & 60/51 \\
+ & & & & \textsc{ESTDH-TS} & 23250.88 & 28.747 & 26.71/5.85 & 5.65 & 0.97 & 60/34 \\
+\cmidrule(lr){1-11}
+\multirow{4}{*}{15} & \multirow{4}{*}{Medium} & \multirow{4}{*}{Medium} & \multirow{4}{*}{High} & Monolithic MILP & 20760.97 & 25.668 & 356.92/-- & -- & 0.59 & 120/106 \\
+ & & & & \textsc{ESTDH-T} & 20688.02 & 25.578 & 117.66/3.03 & -0.35 & 0.98 & 120/40 \\
+ & & & & \textsc{ESTDH-S} & 21609.78 & 26.718 & 14.84/24.05 & 4.09 & 0.01 & 120/29 \\
+ & & & & \textsc{ESTDH-TS} & 21602.41 & 26.709 & 5.17/69.02 & 4.05 & 0.80 & 120/35 \\
+\cmidrule(lr){1-11}
+\multirow{4}{*}{16} & \multirow{4}{*}{Medium} & \multirow{4}{*}{High} & \multirow{4}{*}{Low} & Monolithic MILP & 20741.73 & 25.644 & 3601.41$^{\dagger}$/-- & -- & 1.60 & 30/30 \\
+ & & & & \textsc{ESTDH-T} & 20670.45 & 25.556 & 108.00/33.35 & -0.34 & 0.60 & 30/18 \\
+ & & & & \textsc{ESTDH-S} & 21713.82 & 26.846 & 31.23/115.33 & 4.69 & 0.85 & 30/21 \\
+ & & & & \textsc{ESTDH-TS} & 21968.11 & 27.161 & 7.24/497.78 & 5.91 & 0.38 & 30/21 \\
+\midrule
+\multirow{4}{*}{21} & \multirow{4}{*}{High} & \multirow{4}{*}{Low} & \multirow{4}{*}{High} & Monolithic MILP & 16574.05 & 20.492 & 325.80/-- & -- & 0.98 & 180/139 \\
+ & & & & \textsc{ESTDH-T} & 16574.46 & 20.492 & 93.42/3.49 & 0.00 & 0.87 & 180/43 \\
+ & & & & \textsc{ESTDH-S} & 17867.18 & 22.090 & 6.47/50.35 & 7.80 & 0.31 & 180/23 \\
+ & & & & \textsc{ESTDH-TS} & 17877.18 & 22.103 & 2.60/125.26 & 7.86 & 0.86 & 180/38 \\
+\cmidrule(lr){1-11}
+\multirow{4}{*}{22} & \multirow{4}{*}{High} & \multirow{4}{*}{Medium} & \multirow{4}{*}{Low} & Monolithic MILP & 21516.82 & 26.603 & 3601.74$^{\dagger}$/-- & -- & 23.97 & 45/43 \\
+ & & & & \textsc{ESTDH-T} & 16596.46 & 20.519 & 106.25/33.90 & -22.87 & 1.00 & 45/32 \\
+ & & & & \textsc{ESTDH-S} & 17735.59 & 21.928 & 33.91/106.22 & -17.57 & 0.72 & 45/20 \\
+ & & & & \textsc{ESTDH-TS} & 17850.80 & 22.070 & 6.19/582.05 & -17.04 & 0.98 & 45/28 \\
+\cmidrule(lr){1-11}
+\multirow{4}{*}{26} & \multirow{4}{*}{High} & \multirow{4}{*}{High} & \multirow{4}{*}{Medium} & Monolithic MILP & 22287.56 & 27.556 & 3604.20$^{\dagger}$/-- & -- & 39.00 & 90/83 \\
+ & & & & \textsc{ESTDH-T} & 13670.27 & 16.902 & 567.73/6.35 & -38.66 & 1.00 & 90/34 \\
+ & & & & \textsc{ESTDH-S} & 14830.56 & 18.336 & 35.15/102.53 & -33.46 & 0.97 & 90/53 \\
+ & & & & \textsc{ESTDH-TS} & 14826.59 & 18.331 & 18.59/193.85 & -33.48 & 0.99 & 90/39 \\
+\bottomrule
+\end{tabular}%
+}
+\par\vspace{3pt}
+\begin{minipage}{\textwidth}\footnotesize
+$^{\mathrm{a}}$ Total Gurobi solve time; speedup $=T_{\mathrm{MILP}}/T$ of the heuristic. All methods were solved with Gurobi 12.0.1 on the same machine (Intel Core i9-12900K, four threads per run, four runs at a time). $^{\mathrm{b}}$ $100\,(Z-Z_{\mathrm{MILP}})/Z_{\mathrm{MILP}}$; a negative value means that the heuristic found a better solution than the MILP incumbent. $^{\mathrm{c}}$ Monolithic MILP: terminal MIP gap; heuristics: largest MIP gap among their window, zone, or zone-window problems, on the penalized objective. $^{\dagger}$ The monolithic MILP reached the 3{,}600~s time limit; $Z$ is its best incumbent.
+\end{minipage}
+\end{table}
